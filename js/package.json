@@ -15,7 +15,7 @@
   "author": "",
   "license": "MIT",
   "dependencies": {
-    "minimatch": ">=10.0.1"
+    "minimatch": "11.0.33"
   },
   "devDependencies": {
     "minimatch": ">=10.0.1",
